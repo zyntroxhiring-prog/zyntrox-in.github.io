@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zyntrox — The Future of Skill-Based Hiring in India</title>
+  <meta name="description" content="Zyntrox lets companies hire the best student talent through real coding assessments, proctored desktop exams, and AI-powered shortlisting. India's smartest recruitment platform." />
+  <meta name="keywords" content="Zyntrox, recruitment platform, skill based hiring, coding assessment, campus hiring, HackerRank alternative India" />
+  <meta property="og:title" content="Zyntrox — Hire by Skill. Not by Resume." />
+  <meta property="og:description" content="The most powerful skill-based recruitment platform for Indian companies. Assess, rank, and hire top student talent at scale." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://zyntrox.in" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR GLOW -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        <svg width="34" height="34" viewBox="0 0 32 32" fill="none">
+          <polygon points="4,4 28,4 18,16 28,28 4,28 14,16" fill="url(#ng1)" />
+          <defs><linearGradient id="ng1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00c6ff"/>
+            <stop offset="100%" stop-color="#7b2ff7"/>
+          </linearGradient></defs>
+        </svg>
+        <span>Zyntrox</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#platform" class="nav-a" id="na1">Platform</a></li>
+        <li><a href="#how" class="nav-a" id="na2">How It Works</a></li>
+        <li><a href="#pricing" class="nav-a" id="na3">Pricing</a></li>
+        <li><a href="#careers" class="nav-a" id="na4">Careers</a></li>
+        <li><a href="#contact" class="nav-a" id="na5">Contact</a></li>
+      </ul>
+      <div class="nav-ctas">
+        <a href="#contact" class="btn-nav-ghost" id="nav-login">Log In</a>
+        <a href="#contact" class="btn-nav-primary" id="nav-signup">Start Free →</a>
+      </div>
+      <button class="burger" id="burger" aria-label="menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="aurora">
+      <div class="aurora-layer a1"></div>
+      <div class="aurora-layer a2"></div>
+      <div class="aurora-layer a3"></div>
+    </div>
+    <div class="dot-grid"></div>
+
+    <div class="hero-body">
+      <div class="hero-text-col">
+        <div class="hero-pill" id="hero-pill">
+          <span class="pill-dot"></span>
+          <span>Now Live · Trusted by 50+ Companies</span>
+          <span class="pill-arrow">→</span>
+        </div>
+
+        <h1 class="hero-h1" id="hero-h1">
+          Hire by <span class="shine-text">Skill.</span><br/>
+          Not by Resume.
+        </h1>
+
+        <p class="hero-p" id="hero-p">
+          Zyntrox is India's most powerful recruitment platform — 
+          let students prove their skills through real coding exams and 
+          rise to the top automatically. <strong>Zero bias. Pure talent.</strong>
+        </p>
+
+        <div class="hero-btns" id="hero-btns">
+          <a href="#contact" class="btn-hero-primary" id="hbp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            Start Hiring Free
+          </a>
+          <a href="#how" class="btn-hero-ghost" id="hbg">
+            Watch Demo
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-trust" id="hero-trust">
+          <div class="trust-avatars">
+            <div class="ta" style="background:linear-gradient(135deg,#f97316,#ef4444)">R</div>
+            <div class="ta" style="background:linear-gradient(135deg,#8b5cf6,#6366f1)">P</div>
+            <div class="ta" style="background:linear-gradient(135deg,#06b6d4,#0ea5e9)">A</div>
+            <div class="ta" style="background:linear-gradient(135deg,#10b981,#059669)">S</div>
+            <div class="ta" style="background:linear-gradient(135deg,#f59e0b,#d97706)">M</div>
+          </div>
+          <p><strong>500+ students</strong> assessed last month</p>
+        </div>
+      </div>
+
+      <div class="hero-visual-col" id="hero-visual">
+        <div class="dashboard-float">
+          <div class="df-header">
+            <div class="df-title">
+              <div class="df-icon">📊</div>
+              <div>
+                <div class="df-name">Zyntrox Developer Test</div>
+                <div class="df-sub">Live · 243 candidates</div>
+              </div>
+            </div>
+            <div class="df-live"><span class="live-dot"></span>LIVE</div>
+          </div>
+          <div class="df-leaderboard">
+            <div class="lb-head">
+              <span>#</span><span>Candidate</span><span>Score</span><span>Time</span>
+            </div>
+            <div class="lb-row gold" id="lb1">
+              <span class="rank">🥇</span>
+              <div class="cand-info"><strong>Arjun K.</strong><span>IIT Delhi</span></div>
+              <div class="score-bar-wrap"><div class="score-bar" style="--pct:98%"></div><span>98</span></div>
+              <span class="time-badge">32m</span>
+            </div>
+            <div class="lb-row silver" id="lb2">
+              <span class="rank">🥈</span>
+              <div class="cand-info"><strong>Priya S.</strong><span>NIT Trichy</span></div>
+              <div class="score-bar-wrap"><div class="score-bar" style="--pct:94%"></div><span>94</span></div>
+              <span class="time-badge">38m</span>
+            </div>
+            <div class="lb-row" id="lb3">
+              <span class="rank">🥉</span>
+              <div class="cand-info"><strong>Rahul M.</strong><span>BITS Pilani</span></div>
+              <div class="score-bar-wrap"><div class="score-bar" style="--pct:91%"></div><span>91</span></div>
+              <span class="time-badge">41m</span>
+            </div>
+            <div class="lb-row" id="lb4">
+              <span class="rank">4</span>
+              <div class="cand-info"><strong>Sneha R.</strong><span>VIT Vellore</span></div>
+              <div class="score-bar-wrap"><div class="score-bar" style="--pct:87%"></div><span>87</span></div>
+              <span class="time-badge">45m</span>
+            </div>
+            <div class="lb-row dim" id="lb5">
+              <span class="rank">5</span>
+              <div class="cand-info"><strong>Dev P.</strong><span>Pune Univ.</span></div>
+              <div class="score-bar-wrap"><div class="score-bar" style="--pct:82%"></div><span>82</span></div>
+              <span class="time-badge">49m</span>
+            </div>
+          </div>
+          <div class="df-footer">
+            <div class="df-stat"><div class="ds-n">243</div><div class="ds-l">Appeared</div></div>
+            <div class="df-stat"><div class="ds-n">58m</div><div class="ds-l">Remaining</div></div>
+            <div class="df-stat"><div class="ds-n">97%</div><div class="ds-l">Completion</div></div>
+          </div>
+        </div>
+
+        <!-- Floating exam card -->
+        <div class="float-card exam-card" id="exam-card">
+          <div class="fc-icon">✍️</div>
+          <div>
+            <div class="fc-title">Exam Active</div>
+            <div class="fc-sub">243 students writing now</div>
+          </div>
+        </div>
+
+        <!-- Floating proctoring card -->
+        <div class="float-card proctor-card" id="proctor-card">
+          <div class="fc-icon">🔒</div>
+          <div>
+            <div class="fc-title">AI Proctoring ON</div>
+            <div class="fc-sub">0 violations detected</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats bar -->
+    <div class="hero-stats-bar" id="hero-stats">
+      <div class="hsb-item">
+        <span class="hsb-n" data-target="500" data-suffix="+">500+</span>
+        <span class="hsb-l">Students Assessed</span>
+      </div>
+      <div class="hsb-div"></div>
+      <div class="hsb-item">
+        <span class="hsb-n" data-target="50" data-suffix="+">50+</span>
+        <span class="hsb-l">Companies Trust Us</span>
+      </div>
+      <div class="hsb-div"></div>
+      <div class="hsb-item">
+        <span class="hsb-n" data-target="3" data-suffix="x">3x</span>
+        <span class="hsb-l">Faster Hiring</span>
+      </div>
+      <div class="hsb-div"></div>
+      <div class="hsb-item">
+        <span class="hsb-n" data-target="98" data-suffix="%">98%</span>
+        <span class="hsb-l">Accuracy Rate</span>
+      </div>
+      <div class="hsb-div"></div>
+      <div class="hsb-item">
+        <span class="hsb-n" data-target="1000" data-suffix="+">1000+</span>
+        <span class="hsb-l">Colleges Covered</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE — Trusted By -->
+  <section class="marquee-section">
+    <p class="marquee-label">Trusted by companies & colleges across India</p>
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <div class="mq-item">🏢 Infosys</div>
+        <div class="mq-item">🏢 Wipro</div>
+        <div class="mq-item">🎓 IIT Bombay</div>
+        <div class="mq-item">🏢 TCS</div>
+        <div class="mq-item">🎓 NIT Trichy</div>
+        <div class="mq-item">🚀 PhonePe</div>
+        <div class="mq-item">🎓 BITS Pilani</div>
+        <div class="mq-item">🚀 Razorpay</div>
+        <div class="mq-item">🏢 Cognizant</div>
+        <div class="mq-item">🎓 VIT Vellore</div>
+        <div class="mq-item">🚀 Zepto</div>
+        <div class="mq-item">🏢 HCL Tech</div>
+        <!-- duplicate for seamless loop -->
+        <div class="mq-item">🏢 Infosys</div>
+        <div class="mq-item">🏢 Wipro</div>
+        <div class="mq-item">🎓 IIT Bombay</div>
+        <div class="mq-item">🏢 TCS</div>
+        <div class="mq-item">🎓 NIT Trichy</div>
+        <div class="mq-item">🚀 PhonePe</div>
+        <div class="mq-item">🎓 BITS Pilani</div>
+        <div class="mq-item">🚀 Razorpay</div>
+        <div class="mq-item">🏢 Cognizant</div>
+        <div class="mq-item">🎓 VIT Vellore</div>
+        <div class="mq-item">🚀 Zepto</div>
+        <div class="mq-item">🏢 HCL Tech</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PLATFORM / BENTO FEATURES ===== -->
+  <section id="platform" class="section bento-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">Platform</div>
+        <h2 class="section-title">Everything You Need to<br/><span class="gradient-text">Hire the Best Talent</span></h2>
+        <p class="section-sub">One platform. Zero compromise. Built for the speed of modern hiring.</p>
+      </div>
+      <div class="bento-grid">
+        <!-- Big feature 1 -->
+        <div class="bento-card bento-big reveal" id="b1">
+          <div class="bento-content">
+            <div class="bento-icon">🖥️</div>
+            <h3>Secure Desktop Exam App</h3>
+            <p>Students download the Zyntrox app and take exams in a fully locked, proctored environment. No cheating. No excuses. Just pure skill.</p>
+            <div class="bento-tags"><span>Webcam Proctoring</span><span>Tab Lock</span><span>Anti-Paste</span></div>
+          </div>
+          <div class="bento-visual">
+            <img src="exam.jpg" alt="Zyntrox exam interface" class="bento-img" />
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bento-card reveal" id="b2">
+          <div class="bento-icon">🤖</div>
+          <h3>AI-Powered Shortlisting</h3>
+          <p>Our AI reads code quality, efficiency, and problem-solving patterns to instantly shortlist the top 10% — saving you days of manual review.</p>
+          <div class="ai-visual">
+            <div class="ai-bar"><span>Code Quality</span><div class="ai-fill" style="--w:92%"></div><span>92</span></div>
+            <div class="ai-bar"><span>Efficiency</span><div class="ai-fill" style="--w:87%"></div><span>87</span></div>
+            <div class="ai-bar"><span>Originality</span><div class="ai-fill" style="--w:96%"></div><span>96</span></div>
+            <div class="ai-bar"><span>Speed</span><div class="ai-fill" style="--w:78%"></div><span>78</span></div>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bento-card reveal" id="b3">
+          <div class="bento-icon">📊</div>
+          <h3>Live Leaderboard</h3>
+          <p>Watch rankings update in real time as students submit. Filter by college, score, or language. Know your top hire within minutes of the exam ending.</p>
+          <div class="mini-lb">
+            <div class="mlb-row"><span>🥇 Arjun K.</span><span class="mlb-score score-gold">98</span></div>
+            <div class="mlb-row"><span>🥈 Priya S.</span><span class="mlb-score score-silver">94</span></div>
+            <div class="mlb-row"><span>🥉 Rahul M.</span><span class="mlb-score score-bronze">91</span></div>
+          </div>
+        </div>
+
+        <!-- Feature 4 - wide -->
+        <div class="bento-card bento-wide reveal" id="b4">
+          <div class="bento-content">
+            <div class="bento-icon">⚡</div>
+            <h3>3000+ Question Library</h3>
+            <p>From easy DSA to system design — use our pre-built questions or write your own. Every question is reviewed and difficulty-rated by experts.</p>
+            <div class="qlang-badges">
+              <span class="qlang python">Python</span>
+              <span class="qlang java">Java</span>
+              <span class="qlang cpp">C++</span>
+              <span class="qlang js">JavaScript</span>
+              <span class="qlang sql">SQL</span>
+              <span class="qlang go">Go</span>
+              <span class="qlang rust">Rust</span>
+              <span class="qlang dsa">DSA</span>
+              <span class="qlang sys">System Design</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="bento-card reveal" id="b5">
+          <div class="bento-icon">📩</div>
+          <h3>Bulk Student Invites</h3>
+          <p>Upload a CSV of 10,000 students. They all get a personalised email with their exam link. Done in 30 seconds.</p>
+          <div class="upload-visual">
+            <div class="uv-file">📄 students_list.csv</div>
+            <div class="uv-arrow">↓ Upload</div>
+            <div class="uv-result">✅ 10,000 invites sent</div>
+          </div>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="bento-card reveal" id="b6">
+          <div class="bento-icon">🔒</div>
+          <h3>Zero Tolerance Proctoring</h3>
+          <p>Webcam monitoring, browser lockdown, clipboard blocking, and AI plagiarism detection. Every exam is audit-ready.</p>
+          <div class="proctor-stats">
+            <div class="ps-item"><span class="ps-val">0%</span><span class="ps-l">Cheat Rate</span></div>
+            <div class="ps-item"><span class="ps-val">100%</span><span class="ps-l">Proctored</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section id="how" class="section how-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">Process</div>
+        <h2 class="section-title">From Zero to Hired<br/><span class="gradient-text">in Under 48 Hours</span></h2>
+      </div>
+      <div class="how-grid">
+        <div class="how-steps">
+          <div class="how-step reveal active-step" id="hs1" data-img="dashboard.jpg">
+            <div class="hs-num">01</div>
+            <div class="hs-content">
+              <h3>Create Your Assessment</h3>
+              <p>Log in to your company dashboard. Build a custom exam from our 3000+ question library or write your own. Set time limits, difficulty, and pass marks in under 5 minutes.</p>
+            </div>
+          </div>
+          <div class="how-step reveal" id="hs2" data-img="exam.jpg">
+            <div class="hs-num">02</div>
+            <div class="hs-content">
+              <h3>Students Take the Exam</h3>
+              <p>Share a link. Students download the Zyntrox Desktop App and sit for your exam in a fully proctored, secure environment — from anywhere in India.</p>
+            </div>
+          </div>
+          <div class="how-step reveal" id="hs3" data-img="dashboard.jpg">
+            <div class="hs-num">03</div>
+            <div class="hs-content">
+              <h3>Instant Rankings & Insights</h3>
+              <p>The moment the exam ends, your leaderboard is ready. AI-generated code insights, plagiarism reports, and one-click shortlisting — no manual work needed.</p>
+            </div>
+          </div>
+          <div class="how-step reveal" id="hs4" data-img="dashboard.jpg">
+            <div class="hs-num">04</div>
+            <div class="hs-content">
+              <h3>Interview & Hire</h3>
+              <p>Schedule interviews directly from Zyntrox. Send offer letters, collect acceptances, and close your positions — all inside one platform.</p>
+            </div>
+          </div>
+        </div>
+        <div class="how-visual" id="how-visual">
+          <div class="how-img-wrap">
+            <img src="dashboard.jpg" alt="Dashboard" class="how-img" id="how-img" />
+            <div class="how-img-glow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-section">
+    <div class="stats-aurora">
+      <div class="sa1"></div><div class="sa2"></div>
+    </div>
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal" id="st1">
+          <div class="si-num" data-target="500" data-suffix="+">0+</div>
+          <div class="si-label">Students Assessed</div>
+        </div>
+        <div class="stat-item reveal" id="st2">
+          <div class="si-num" data-target="50" data-suffix="+">0+</div>
+          <div class="si-label">Companies Onboarded</div>
+        </div>
+        <div class="stat-item reveal" id="st3">
+          <div class="si-num" data-target="1000" data-suffix="+">0+</div>
+          <div class="si-label">Colleges Covered</div>
+        </div>
+        <div class="stat-item reveal" id="st4">
+          <div class="si-num" data-target="48" data-suffix="h">0h</div>
+          <div class="si-label">Avg. Time to Hire</div>
+        </div>
+      </div>
+      <div class="stats-cta">
+        <p>Join the companies already hiring smarter with Zyntrox</p>
+        <a href="#contact" class="btn-hero-primary" id="stats-cta-btn">Get Early Access →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">Testimonials</div>
+        <h2 class="section-title">What Companies Are Saying</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card reveal" id="tc1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"We hired 12 engineers in one week through Zyntrox. The leaderboard gave us instant clarity on who to call. Absolutely game-changing for our startup."</p>
+          <div class="testi-author">
+            <div class="ta-avatar" style="background:linear-gradient(135deg,#f97316,#ef4444)">V</div>
+            <div>
+              <div class="ta-name">Vivek Sharma</div>
+              <div class="ta-role">CTO, TechNova Startup</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal featured-testi" id="tc2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"The proctoring system is bulletproof. We ran an exam for 800 students across India — zero cheating incidents. Zyntrox saved us months of manual screening."</p>
+          <div class="testi-author">
+            <div class="ta-avatar" style="background:linear-gradient(135deg,#8b5cf6,#6366f1)">A</div>
+            <div>
+              <div class="ta-name">Anjali Mehta</div>
+              <div class="ta-role">Head of HR, FinEdge Technologies</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal" id="tc3">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-quote">"Our campus recruitment used to take 3 months. With Zyntrox, we shortlisted 50 candidates from 600 applicants in 2 days. Mind-blowing efficiency."</p>
+          <div class="testi-author">
+            <div class="ta-avatar" style="background:linear-gradient(135deg,#10b981,#059669)">R</div>
+            <div>
+              <div class="ta-name">Rohan Kapoor</div>
+              <div class="ta-role">Founder, BuildStack Labs</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section id="pricing" class="section pricing-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">Pricing</div>
+        <h2 class="section-title">Simple, Transparent Pricing</h2>
+        <p class="section-sub">No hidden fees. Start free, scale as you grow.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card reveal" id="pc1">
+          <div class="pc-top">
+            <div class="pc-name">Starter</div>
+            <div class="pc-price"><span class="pc-currency">₹</span>0<span class="pc-period">/month</span></div>
+            <div class="pc-desc">Perfect to get started and test the platform.</div>
+          </div>
+          <ul class="pc-features">
+            <li>✅ Up to 20 candidates/month</li>
+            <li>✅ Basic question library</li>
+            <li>✅ Email invitations</li>
+            <li>✅ Leaderboard & scores</li>
+            <li>❌ AI proctoring</li>
+            <li>❌ Custom branding</li>
+            <li>❌ CSV bulk upload</li>
+          </ul>
+          <a href="#contact" class="btn-price-ghost" id="pc1-btn">Get Started Free</a>
+        </div>
+        <div class="price-card price-featured reveal" id="pc2">
+          <div class="pc-badge">Most Popular</div>
+          <div class="pc-top">
+            <div class="pc-name">Growth</div>
+            <div class="pc-price"><span class="pc-currency">₹</span>4,999<span class="pc-period">/month</span></div>
+            <div class="pc-desc">For startups and growing companies hiring at scale.</div>
+          </div>
+          <ul class="pc-features">
+            <li>✅ Unlimited candidates</li>
+            <li>✅ Full question library (3000+)</li>
+            <li>✅ Bulk CSV invitations</li>
+            <li>✅ Live leaderboard</li>
+            <li>✅ AI webcam proctoring</li>
+            <li>✅ Custom Zyntrox branding</li>
+            <li>✅ Priority support</li>
+          </ul>
+          <a href="#contact" class="btn-price-primary" id="pc2-btn">Start Free Trial →</a>
+        </div>
+        <div class="price-card reveal" id="pc3">
+          <div class="pc-top">
+            <div class="pc-name">Enterprise</div>
+            <div class="pc-price"><span class="pc-currency">₹</span><span style="font-size:1.8rem">Custom</span></div>
+            <div class="pc-desc">For large companies, MNCs, and campus drives at scale.</div>
+          </div>
+          <ul class="pc-features">
+            <li>✅ Everything in Growth</li>
+            <li>✅ White-label platform</li>
+            <li>✅ Dedicated account manager</li>
+            <li>✅ SLA guarantee</li>
+            <li>✅ On-premise deployment</li>
+            <li>✅ Custom integrations (ATS/HRMS)</li>
+            <li>✅ 24/7 phone support</li>
+          </ul>
+          <a href="mailto:founder@zyntrox.in" class="btn-price-ghost" id="pc3-btn">Talk to Sales →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CAREERS ===== -->
+  <section id="careers" class="section careers-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">Careers</div>
+        <h2 class="section-title">Join the Team<br/><span class="gradient-text">Building India's Future of Hiring</span></h2>
+        <p class="section-sub">We're remote-first, move fast, and believe everyone deserves to be hired for their skills. Come build with us.</p>
+      </div>
+      <div class="perks-row">
+        <div class="perk reveal" id="pk1"><div class="perk-icon">🌍</div><div><strong>Remote First</strong><p>Work from anywhere in India</p></div></div>
+        <div class="perk reveal" id="pk2"><div class="perk-icon">🚀</div><div><strong>Equity & ESOPs</strong><p>Own a piece of what you build</p></div></div>
+        <div class="perk reveal" id="pk3"><div class="perk-icon">📚</div><div><strong>Learning Budget</strong><p>₹25,000/year for your growth</p></div></div>
+        <div class="perk reveal" id="pk4"><div class="perk-icon">💪</div><div><strong>Health Insurance</strong><p>Full family coverage</p></div></div>
+      </div>
+      <div class="jobs-list">
+        <div class="job-row reveal" id="jr1">
+          <div class="jr-left">
+            <div class="jr-icon">💻</div>
+            <div>
+              <div class="jr-title">Full Stack Developer</div>
+              <div class="jr-tags"><span>React</span><span>Node.js</span><span>Electron</span><span>PostgreSQL</span></div>
+            </div>
+          </div>
+          <div class="jr-right">
+            <span class="jr-type">Full-time · Remote</span>
+            <a href="mailto:careers@zyntrox.in?subject=Application - Full Stack Developer" class="btn-apply" id="apply1">Apply →</a>
+          </div>
+        </div>
+        <div class="job-row reveal" id="jr2">
+          <div class="jr-left">
+            <div class="jr-icon">🎨</div>
+            <div>
+              <div class="jr-title">Product Designer (UI/UX)</div>
+              <div class="jr-tags"><span>Figma</span><span>Design Systems</span><span>Prototyping</span></div>
+            </div>
+          </div>
+          <div class="jr-right">
+            <span class="jr-type">Full-time · Remote</span>
+            <a href="mailto:careers@zyntrox.in?subject=Application - UI/UX Designer" class="btn-apply" id="apply2">Apply →</a>
+          </div>
+        </div>
+        <div class="job-row featured-job reveal" id="jr3">
+          <div class="jr-left">
+            <div class="jr-icon">📈</div>
+            <div>
+              <div class="jr-title">Growth & Sales Manager <span class="hot-badge">🔥 HOT</span></div>
+              <div class="jr-tags"><span>B2B Sales</span><span>Campus Relations</span><span>CRM</span></div>
+            </div>
+          </div>
+          <div class="jr-right">
+            <span class="jr-type">Full-time · Hybrid</span>
+            <a href="mailto:careers@zyntrox.in?subject=Application - Growth Manager" class="btn-apply btn-apply-hot" id="apply3">Apply →</a>
+          </div>
+        </div>
+        <div class="job-row reveal" id="jr4">
+          <div class="jr-left">
+            <div class="jr-icon">🤖</div>
+            <div>
+              <div class="jr-title">Machine Learning Engineer</div>
+              <div class="jr-tags"><span>Python</span><span>PyTorch</span><span>NLP</span><span>CV</span></div>
+            </div>
+          </div>
+          <div class="jr-right">
+            <span class="jr-type">Full-time · Remote</span>
+            <a href="mailto:careers@zyntrox.in?subject=Application - ML Engineer" class="btn-apply" id="apply4">Apply →</a>
+          </div>
+        </div>
+      </div>
+      <div class="careers-footer reveal" id="cf">
+        <p>Don't see your role? We're always looking for exceptional people.</p>
+        <a href="mailto:careers@zyntrox.in" class="btn-hero-ghost" id="open-app">Send Open Application →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BIG CTA ===== -->
+  <section class="cta-section">
+    <div class="cta-aurora"><div class="cta-a1"></div><div class="cta-a2"></div></div>
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-tag">Ready to Hire Smarter?</div>
+        <h2 class="cta-title">Start Building Your<br/><span class="shine-text">Dream Team Today.</span></h2>
+        <p class="cta-sub">Join 50+ companies across India who've already made Zyntrox their recruitment engine. Free to start. No credit card needed.</p>
+        <div class="cta-btns">
+          <a href="#contact" class="btn-hero-primary" id="cta-start">Start Free — It's Free →</a>
+          <a href="mailto:founder@zyntrox.in" class="btn-hero-ghost" id="cta-talk">Talk to Founder</a>
+        </div>
+        <p class="cta-fine">No credit card · Free forever plan · Setup in 5 minutes</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-tag">Contact</div>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub">Company looking to hire? Student wanting early access? Investor? We want to hear from you.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-left reveal" id="contact-left">
+          <div class="contact-card" id="cc-email">
+            <div class="cc-icon">✉️</div>
+            <div class="cc-label">Email</div>
+            <a href="mailto:founder@zyntrox.in" class="cc-val">founder@zyntrox.in</a>
+          </div>
+          <div class="contact-card" id="cc-linkedin">
+            <div class="cc-icon">💼</div>
+            <div class="cc-label">LinkedIn</div>
+            <a href="https://linkedin.com/company/zyntrox" target="_blank" class="cc-val">linkedin.com/company/zyntrox</a>
+          </div>
+          <div class="contact-card" id="cc-twitter">
+            <div class="cc-icon">🐦</div>
+            <div class="cc-label">Twitter / X</div>
+            <a href="https://twitter.com/zyntrox" target="_blank" class="cc-val">@zyntrox</a>
+          </div>
+          <div class="contact-card" id="cc-loc">
+            <div class="cc-icon">📍</div>
+            <div class="cc-label">Location</div>
+            <span class="cc-val">India 🇮🇳 · Remote-First</span>
+          </div>
+          <div class="response-badge">
+            <span class="rb-dot"></span>
+            Average response time: <strong>under 2 hours</strong>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form" onsubmit="submitForm(event)">
+          <div class="fg"><label for="f-name">Full Name</label><input type="text" id="f-name" placeholder="Rahul Sharma" required /></div>
+          <div class="fg"><label for="f-email">Work Email</label><input type="email" id="f-email" placeholder="rahul@company.com" required /></div>
+          <div class="fg"><label for="f-company">Company / College</label><input type="text" id="f-company" placeholder="TechNova Pvt. Ltd." /></div>
+          <div class="fg">
+            <label for="f-type">I am a...</label>
+            <select id="f-type">
+              <option>Company / Employer</option>
+              <option>Student</option>
+              <option>Investor</option>
+              <option>Partner / College</option>
+              <option>Job Applicant</option>
+            </select>
+          </div>
+          <div class="fg"><label for="f-msg">Message</label><textarea id="f-msg" rows="4" placeholder="Tell us about your hiring needs..." required></textarea></div>
+          <button type="submit" class="btn-hero-primary btn-full-w" id="f-submit">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-ok" id="form-ok">✅ Sent! We'll reply within 2 hours.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#home" class="nav-logo" id="footer-logo">
+            <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
+              <polygon points="4,4 28,4 18,16 28,28 4,28 14,16" fill="url(#ng2)" />
+              <defs><linearGradient id="ng2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#00c6ff"/>
+                <stop offset="100%" stop-color="#7b2ff7"/>
+              </linearGradient></defs>
+            </svg>
+            <span>Zyntrox</span>
+          </a>
+          <p class="footer-desc">India's most powerful skill-based recruitment platform. Hire by ability. Not by pedigree.</p>
+          <div class="footer-socials">
+            <a href="https://linkedin.com/company/zyntrox" target="_blank" class="social-btn" id="fb-li">in</a>
+            <a href="https://twitter.com/zyntrox" target="_blank" class="social-btn" id="fb-tw">𝕏</a>
+            <a href="mailto:founder@zyntrox.in" class="social-btn" id="fb-em">✉</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#platform">Platform</a>
+          <a href="#how">How It Works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#">Download App</a>
+          <a href="#">API Docs</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#careers">Careers</a>
+          <a href="#">About Us</a>
+          <a href="#">Blog</a>
+          <a href="#">Press Kit</a>
+          <a href="#">Investors</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Security</a>
+          <a href="#">GDPR</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="mailto:support@zyntrox.in">support@zyntrox.in</a>
+          <a href="mailto:careers@zyntrox.in">careers@zyntrox.in</a>
+          <a href="#">Help Center</a>
+          <a href="#">Status Page</a>
+          <a href="#">Community</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Zyntrox Technologies Pvt. Ltd. · Made with ❤️ in India 🇮🇳</p>
+        <p class="footer-mono">zyntrox.in</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
